@@ -1,5 +1,5 @@
-# InitWatch (demo prototype)
-A Web-Based El Niño Heat and Water Readiness Monitoring System for Schools in Cabuyao City, Laguna.
+# InitWatch
+A Web-Based El Niño Heat and Water Readiness Monitoring System for Schools
 For school heads, coordinators and authorized personnel to record heat and water conditions and track preparedness.
 HTML, CSS, vanilla JavaScript, LocalStorage, SVG.
 
