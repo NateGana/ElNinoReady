@@ -30,4 +30,3 @@ Replace load/save in core.js with Firestore, db.users with Firebase Auth, and en
 
 ## Testing
 See docs/TESTING_CHECKLIST.md.
-sdad
